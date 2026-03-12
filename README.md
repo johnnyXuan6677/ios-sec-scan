@@ -69,3 +69,5 @@ This strips away all console formatting and outputs a pure JSON array, perfect f
 ## 📬 Support
 If you encounter any issues or want to request a new scanning rule, please contact: [[My Github Issue](https://github.com/johnnyXuan6677/ios-sec-scan/issues)]
 Purchasing this product grants you lifetime free updates to the core rule engine. Happy coding, and may your App Store reviews be swift!
+
+> 🚀 **Get the pre-compiled macOS binary and support the development here:** [Download on Gumroad](https://johnnychengdev.gumroad.com/l/ios-sec-scan)
